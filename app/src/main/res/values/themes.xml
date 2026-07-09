@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark, no action bar (WebView-less screens, splash, widget config) -->
+    <style name="Theme.TerraVita" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/panel</item>
+        <item name="colorPrimaryDark">@color/bg</item>
+        <item name="colorAccent">@color/cyan</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:textColorPrimary">@color/text</item>
+    </style>
+
+    <!-- Dark, WITH action bar (WebView + settings menus) -->
+    <style name="Theme.TerraVita.Bar" parent="Theme.AppCompat">
+        <item name="colorPrimary">@color/panel</item>
+        <item name="colorPrimaryDark">@color/bg</item>
+        <item name="colorAccent">@color/cyan</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:textColorPrimary">@color/text</item>
+    </style>
+
+    <style name="Theme.TerraVita.Splash" parent="Theme.TerraVita">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

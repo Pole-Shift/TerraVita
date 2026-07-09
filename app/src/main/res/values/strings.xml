@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TerraVita</string>
+    <string name="settings">Settings</string>
+    <string name="reload">Reload</string>
+    <string name="enable_alerts">Enable alerts &amp; notifications</string>
+    <string name="alerts_desc">When on, TerraVita checks periodically for M/X-class solar flares and M4.5+ earthquakes and notifies you in the background.</string>
+    <string name="test_notification">Send test notification</string>
+    <string name="widget_pick">Choose the data this widget shows</string>
+    <string name="widget_desc">TerraVita widget</string>
+</resources>

@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'net.ki4kao.terravita'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "net.ki4kao.terravita"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    // Name the built APK TerraVita.apk (instead of app-debug.apk).
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            output.outputFileName = "TerraVita.apk"
+        }
+    }
+}
+
+dependencies {
+    // Align every Kotlin stdlib artifact to 1.9.24 (prevents classpath conflicts).
+    implementation(platform("org.jetbrains.kotlin:kotlin-bom:1.9.24"))
+    implementation "org.jetbrains.kotlin:kotlin-stdlib"
+
+    implementation "androidx.core:core-ktx:1.13.1"
+    implementation "androidx.appcompat:appcompat:1.7.0"
+    implementation "androidx.webkit:webkit:1.11.0"
+    implementation "androidx.swiperefreshlayout:swiperefreshlayout:1.1.0"
+    implementation "androidx.work:work-runtime-ktx:2.9.0"
+}
